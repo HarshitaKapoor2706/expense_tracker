@@ -1,0 +1,9 @@
+*.exe
+*.zip
+*.jar
+build/
+.gradle/
+.idea/
+*.log
+
+platform-tools/
